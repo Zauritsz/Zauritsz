@@ -1,4 +1,4 @@
-# Hi, I'm Mateusz
+# Hi, I'm Zauritsz
 
 I build small, useful programs
 
