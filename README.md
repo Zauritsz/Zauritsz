@@ -1,6 +1,7 @@
 # Hi, I'm Mateusz
 
-I build small, useful programs and I'm looking for my first job in software.
+I build small, useful programs
+
 
 ### Drop
 Sends files between a Windows PC and a phone over your own Wi-Fi. No account, no cloud. It waits in the background with about 5 MB of memory and checks files between computers for damage.
